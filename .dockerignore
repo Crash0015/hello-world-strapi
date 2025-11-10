@@ -1,0 +1,19 @@
+# Local database files (should not be in the image!)
+
+.tmp/
+database/
+\*.sqlite
+
+# Dependencies (installed INSIDE the container)
+
+node_modules/
+
+# Build files
+
+build/
+dist/
+
+# Logs and others
+
+\*.log
+.env
